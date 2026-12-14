@@ -12,4 +12,4 @@
 # then proceed with the validation back in the Galinatal notebooks (for whatever year you're doing it)
 
 # unfortunately, the models i trained are way to big for github, as are all the tiles I made, so I cant put them here to be used
-# email me if you want that stuff
+# email me if you want that stuff: tobias.fleisch@uzh.ch
