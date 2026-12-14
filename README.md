@@ -1,3 +1,6 @@
+# this is a course project I made to train two semantic segmentation model to classify coniferous/mixed/deciduous forest from infrared aerial imagery for the Walgau valley in vorarlberg
+
+
 # sds320 environment was created following the instructions from the course setup
 # detailed in the environment file here
 
